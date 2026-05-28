@@ -3,3 +3,6 @@ dogs/
 .venv/
 __pycache__/
 *.yaml
+*.zip
+__MACOSX/
+.DS_Store
